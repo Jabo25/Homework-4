@@ -1,0 +1,23 @@
+# Unity generated/folder
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Memory captured by former editor
+*.pidb
+*.pdb.meta
+
+# Any .cs files that are created by the editor
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.unity
+
+# Auto-generated VS solution files
+.vs/
